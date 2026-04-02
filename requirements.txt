@@ -1,0 +1,14 @@
+# API backend
+fastapi
+uvicorn[standard]
+pydantic
+
+# HuggingFace inference
+torch
+transformers
+sentencepiece
+safetensors
+
+# Voice explanation
+gTTS
+pyttsx3
